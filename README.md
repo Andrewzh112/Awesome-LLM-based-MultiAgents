@@ -132,6 +132,7 @@ BibTex citation if you find our work useful:
 - [2023/10] **How FaR Are Large Language Models From Agents with Theory-of-Mind?** *Pei Zhou (Google) et al. arXiv* [[Paper](https://arxiv.org/abs/2310.03051)] * (ToM)
 
 ## Social/Simulation/Role-play
+- [2026/07] **CityReal: Human-Aligned Urban Behavior and City Dynamics Simulation with Large-Scale LLM Agents** *Nicolas Bougie (Woven by Toyota) et al. arXiv* [[Paper](https://arxiv.org/abs/2608.16897)]
 - [2023/12] **The Challenge of Using LLMs to Simulate Human Behavior: A Causal Inference Perspective** *George Gui et al. arXiv* [[Paper](https://arxiv.org/abs/2312.15524)] #
 - [2023/12] **Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia** *Alexander Sasha Vezhnevets (Google DeepMind) et al. arXiv* [[Paper](https://arxiv.org/abs/2312.03664)] #
 - [2023/11] **How Far Can We Extract Diverse Perspectives from Large Language Models? Criteria-Based Diversity Prompting!** *Shirley Anugrah Hayati et al. arXiv* [[Paper](https://arxiv.org/abs/2311.09799)] #
