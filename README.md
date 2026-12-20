@@ -272,6 +272,7 @@ BibTex citation if you find our work useful:
 - [🐨CoALA: Awesome Language Agents](https://github.com/ysymyth/awesome-language-agents)
 - [The Rise and Potential of Large Language Model Based Agents: A Survey](https://github.com/WooooDyy/LLM-Agent-Paper-List)
 - [A Survey on LLM-based Autonomous Agents](https://github.com/Paitesanshi/LLM-Agent-Survey)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## TODOs
 - [x] Make repo visible to public
